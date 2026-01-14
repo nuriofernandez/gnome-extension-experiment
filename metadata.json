@@ -1,0 +1,7 @@
+{
+  "name": "Gnome extension template",
+  "description": "Clickable top bar icon for GNOME",
+  "uuid": "simple-icon@nurio.me",
+  "shell-version": [ "49" ],
+  "version": 1
+}
